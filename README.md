@@ -1,4 +1,4 @@
-# Neon Orbit — Login & Sign Up
+# Nova — Login & Sign Up
 
 یه صفحه‌ی ورود و ثبت‌نام دو‌حالته با طراحی مینیمال و افکت نئون، فقط با HTML/CSS/JS خالص (بدون فریم‌ورک).
 
